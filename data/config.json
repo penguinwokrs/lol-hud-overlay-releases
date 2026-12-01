@@ -14,7 +14,7 @@
     }
   ],
   "ultHud": {
-    "_note": "ゲーム標準の観戦 HUD 左右の顔アイコン右上にあるウルト表示の中心（画面座標）。1920x1080・HUD 拡大率既定で実測。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する。画面サイズや HUD 拡大率を変えたら測り直す",
+    "_note": "ゲーム標準の観戦 HUD 左右の顔アイコン右上にあるウルト表示の中心（画面座標）。1920x1080・HUD 拡大率既定で実測。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する（900・1440・2160 で確認。数字の字形は高さごとに違うので digits.json の stack に高さごとの形がある。900 ではドリーム メーカーのアイコンがゲームの絵と合わず見つからない）。画面サイズや HUD 拡大率を変えたら測り直す",
     "xs": [
       72,
       1847
@@ -33,7 +33,7 @@
     "iconScale": 3.2
   },
   "spellHud": {
-    "_note": "ゲーム標準の観戦 HUD 左右の顔の横にあるサモナースペル（縦に 2 つ）の中心。x は画面座標、y は ultHud.ys からのずれ（上・下）。CD 中は中心から 12 時へ白い線が出るので、中心の列を読む。1920x1080・HUD 拡大率既定で実測。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する。",
+    "_note": "ゲーム標準の観戦 HUD 左右の顔の横にあるサモナースペル（縦に 2 つ）の中心。x は画面座標、y は ultHud.ys からのずれ（上・下）。CD 中は中心から 12 時へ白い線が出るので、中心の列を読む。1920x1080・HUD 拡大率既定で実測。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する（900・1440・2160 で確認。数字の字形は高さごとに違うので digits.json の stack に高さごとの形がある。900 ではドリーム メーカーのアイコンがゲームの絵と合わず見つからない）。",
     "xs": [
       15,
       1904
@@ -47,7 +47,7 @@
   "splashSeconds": 8,
   "pollMs": 500,
   "questHud": {
-    "_note": "ゲーム標準の観戦 HUD 左右のパネルで、BOT の行（上から 4 人目）のロールクエストのアイコンの範囲（画面座標 [青, 赤] の x、y、一辺）。達成後は報酬の枠の靴が出るので、靴のアイコン（CommunityDragon）と比べて、移った後に強化した靴を読む。maxDiff: これより似ていなければ読めないとする（平均の差 0〜255）。1920x1080・HUD 拡大率既定で実測（issue #7）。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する。size: 靴の絵の一辺は floor(19.5 × ゲームの高さ / 1080)（900・1080・1440・2160 で 16・19・26・39px。2026-11-14 実機）。位置も 0〜2px ずれるので、2px 広く切り出してずらして探す。",
+    "_note": "ゲーム標準の観戦 HUD 左右のパネルの、ロールクエストの枠（各行のスペルの下）の範囲（画面座標 [青, 赤] の x、BOT の行（上から 4 人目）の y、一辺）。ほかの行の y は、ultHud.ys の行の差だけずらす（1080 で 202・305・408・511・614）。枠は達成の前はその選手のキーストーン、達成の後は報酬の絵になり、巻き戻しても戻らない（#188）。報酬の絵（roleQuest の screen と、BOT は靴の全部）と比べて達成を読む。BOT は移った後に強化した靴もここから読む（issue #7）。2026-11-27 に 20:00 の 1 枚で、報酬の絵との差は 8.9〜13.3、ほかの絵とは 29 以上。maxDiff: これより似ていなければ読めないとする（平均の差 0〜255）。1920x1080・HUD 拡大率既定で実測（issue #7）。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する。size: 靴の絵の一辺は floor(19.5 × ゲームの高さ / 1080)（900・1080・1440・2160 で 16・19・26・39px。2026-11-14 実機）。位置も 0〜2px ずれるので、2px 広く切り出してずらして探す。",
     "xs": [
       5,
       1893
@@ -57,7 +57,7 @@
     "maxDiff": 25
   },
   "topHud": {
-    "_note": "ゲーム標準の HUD 上部の撃破数・タワーの数を読む範囲（画面座標、[青, 赤]）。1920x1080・HUD 拡大率既定で実測。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する。数字は web/digits.json の見本と形を比べて読む",
+    "_note": "ゲーム標準の HUD 上部の撃破数・タワーの数を読む範囲（画面座標、[青, 赤]）。1920x1080・HUD 拡大率既定で実測。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する（900・1440・2160 で確認。数字の字形は高さごとに違うので digits.json の stack に高さごとの形がある。900 ではドリーム メーカーのアイコンがゲームの絵と合わず見つからない）。数字は web/digits.json の見本と形を比べて読む",
     "y": 8,
     "w": 35,
     "h": 27,
@@ -91,15 +91,18 @@
   },
   "data": {
     "_note": "このファイル（と digits.json）はアプリとは別に更新できる（配布用リポジトリの data/。署名つき）。version: データの版（上げたら data-v<version> のタグで公開）、minApp: このデータを読めるアプリの最低の版",
-    "version": 7,
-    "minApp": "0.1.12",
-    "digitsSha256": "0fb2040e140198b9de0138d385daf76e9721946cb08ae706868f569fa80d6d8e"
+    "version": 11,
+    "minApp": "0.1.20",
+    "digitsSha256": "244c197507ad289d802b7f39fa070de7d624d53610325d62fa8530299856a2d4"
   },
   "roleQuest": {
-    "_note": "ロールクエスト（2026 S2）。quest: 達成前に出すクエストのアイテム、達成の判定と報酬: TOP は rewardSpell を持ったら、JUNGLE は rewardSpellPrefix で始まるスマイト、MIDDLE は bootsDepth 段階目の靴、BOTTOM は 7 番目の枠に移った靴を出す、UTILITY は rewardItem（とその強化後）",
+    "_note": "ロールクエスト（2026 S2。web/model.js の roleQuest）。quest: 達成前に出すクエストのアイテム。screen: 達成の後に左右のパネルの枠（questHud）に出る報酬の絵のアイテム（Data Dragon。BOT は靴も全部）。API での判定: JUNGLE は rewardSpellPrefix で始まるスマイト、MIDDLE は bootsDepth 段階目の靴、BOTTOM は 7 番目の枠に移った靴、UTILITY は rewardItem（とその強化後）。TOP は API では分からない（強化テレポートは全員が 10:00 に受け取る。#192）ので画面だけ。TOP の報酬はテレポートを持つ選手が 1221、持たない選手が 1220。JUNGLE の枠の絵（緑の影）はどのアイコンとも合わなかったので API だけ。UTILITY も API だけ（SUP のコントロール ワードはいつもクエストの枠に入るので、達成の前でもワードの絵になる恐れがある。2026-11-27）",
     "TOP": {
       "quest": 1200,
-      "rewardSpell": "S12_SummonerTeleportUpgrade"
+      "screen": [
+        1221,
+        1220
+      ]
     },
     "JUNGLE": {
       "quest": 1204,
@@ -107,10 +110,16 @@
     },
     "MIDDLE": {
       "quest": 1201,
-      "bootsDepth": 3
+      "bootsDepth": 3,
+      "screen": [
+        1206
+      ]
     },
     "BOTTOM": {
-      "quest": 1202
+      "quest": 1202,
+      "screen": [
+        1207
+      ]
     },
     "UTILITY": {
       "quest": 1203,
@@ -118,23 +127,29 @@
     }
   },
   "spellIcons": {
-    "_note": "サモナースペルの名前（API の rawDisplayName の中の名前）→ 画像のファイル名（CommunityDragon の game/data/spells/icons2d/）。CommunityDragon のスペルのデータには名前が無いので表で引く。表に無い強化版は名前の頭が一致する元のスペルの画像。試合中に強化されるスペル: スマイトは 通常 → アンリーシュド → ペット別プライマル（スコーチクロウ・ガストウォーカー・モスストンパー）、テレポートは真テレポート",
-    "SummonerBarrier": "summonerbarrier.png",
-    "SummonerBoost": "summoner_boost.png",
-    "SummonerDot": "summonerignite.png",
-    "SummonerExhaust": "summoner_exhaust.png",
-    "SummonerFlash": "summoner_flash.png",
-    "SummonerHaste": "summoner_haste.png",
-    "SummonerHeal": "summoner_heal.png",
-    "SummonerMana": "summonermana.png",
-    "SummonerSmite": "summoner_smite.png",
-    "SummonerSnowball": "summoner_mark.png",
-    "SummonerTeleport": "summoner_teleport_new.png",
-    "S5_SummonerSmitePlayerGanker": "avatarsmite_firstupgrade.png",
-    "SummonerSmiteAvatarOffensive": "1101_smite.png",
-    "SummonerSmiteAvatarUtility": "1102_smite.png",
-    "SummonerSmiteAvatarDefensive": "1103_smite.png",
-    "S12_SummonerTeleportUpgrade": "unleashed_teleport_new.png"
+    "_note": "サモナースペルの画像。名前（API の rawDisplayName の中の名前）→ 場所。lcu: LoL クライアントの /lol-game-data/assets/ の下（小文字。HUD はここを先に使い、予備は Data Dragon の summoner.json の同じ名前。#315。基本のスペルは LCU の v1/summoner-spells.json の iconPath を 16.23 で写した。前のバージョンのアプリは Data Dragon（summoner.json）を先に見るので、基本のスペルを足しても、開いてから summoner.json が届くまでの短い間だけ LCU の画像になる（届けば前と同じ）。表に無いスペルは Data Dragon）。試合中に強化されるもの（Data Dragon に無い）もここ、cd: CommunityDragon の game/data/spells/icons2d/ のファイル名（LCU にも無いもの。アプリが起動時から裏でキャッシュに入れる）。どこにも無い強化版は、名前の頭（S5_ 等を外す）が一致する元のスペルの Data Dragon の画像。スマイトは 通常 → アンリーシュド → ペット別プライマル（スコーチクロウ・ガストウォーカー・モスストンパー）、テレポートは真テレポート",
+    "lcu": {
+      "SummonerBarrier": "data/spells/icons2d/summonerbarrier.png",
+      "SummonerBoost": "data/spells/icons2d/summoner_boost.png",
+      "SummonerCherryFlash": "data/spells/icons2d/summoner_flash.png",
+      "SummonerCherryHold": "data/spells/icons2d/icon_summonerspell_flee.2v2_mode_fighters.png",
+      "SummonerDot": "data/spells/icons2d/summonerignite.png",
+      "SummonerExhaust": "data/spells/icons2d/summoner_exhaust.png",
+      "SummonerFlash": "data/spells/icons2d/summoner_flash.png",
+      "SummonerHaste": "data/spells/icons2d/summoner_haste.png",
+      "SummonerHeal": "data/spells/icons2d/summoner_heal.png",
+      "SummonerMana": "data/spells/icons2d/summonermana.png",
+      "SummonerSmite": "data/spells/icons2d/summoner_smite.png",
+      "SummonerSnowball": "data/spells/icons2d/summoner_mark.png",
+      "SummonerTeleport": "data/spells/icons2d/summoner_teleport_new.png",
+      "SummonerSmiteAvatarOffensive": "data/spells/icons2d/1101_smite.png",
+      "SummonerSmiteAvatarUtility": "data/spells/icons2d/1102_smite.png",
+      "SummonerSmiteAvatarDefensive": "data/spells/icons2d/1103_smite.png"
+    },
+    "cd": {
+      "S5_SummonerSmitePlayerGanker": "avatarsmite_firstupgrade.png",
+      "S12_SummonerTeleportUpgrade": "unleashed_teleport_new.png"
+    }
   },
   "drakeIcons": {
     "_note": "ゲーム標準の上部 HUD の下に並ぶ、倒したドラゴンの属性アイコン（画面座標、1920x1080・HUD 拡大率既定で実測）。倒した順に、青は中央から左へ、赤は右へ並ぶ。x0: 1 枠目の左端 [青, 赤]、step: 次の枠までの差。属性は templates（形の見本）で読む。2026-11-12 までは明るい画素の平均色（refs）でも読んでいたが、6 属性すべての形の見本がそろったのでやめた（平均色は後ろの地形が明るいと外れ、推定の色はオーシャンで 80、インファーナルで 33 ずれていた）",
@@ -151,6 +166,9 @@
     "h": 20,
     "templatesNote": "形の見本（issue #17）: ゲームの高さごと（\"1080\" など）の、実画面の同じ枠（BGRA、base64。大きさは read.js の scaleRect で換算した枠）。見本の明るい画素だけを ±ceil(高さ/1080) px ずらして比べ、平均の差が maxDiff 以下なら読む。後ろの地形が明るくても読める。今の高さの見本が無ければ読まない（画面中央の告知から補う）。tools/set-template.mjs で入れる",
     "maxDiff": 20,
+    "ratio": 1.5,
+    "scaledMaxDiff": 45,
+    "relativeNote": "相対の判定（reader.use が new。設計 4.2）: 一番近い属性が 2 番目より ratio 倍以上近いときだけ読む。その高さの見本が無いときは一番高い高さの見本を縮めて使い、差の上限は scaledMaxDiff（縮めた見本は差が大きめ）。空き枠は上部 HUD のドラゴンの数で決まるので、ここでは見分けなくてよい",
     "templates": {
       "900": {
         "infernal": "FxEH/xcRB/8XEQf/Fg4G/xYPBf8XEAj/FxIJ/xINB/8SDAT/FQ4F/xUPBf8VDwX/FQ8F/xUPBf8VDgT/FA4E/xkSCP8YEQj/GBEI/xgQCP8ZEgn/GhcN/xQRC/8hLD7/HyYy/xEMBf8WEAX/FhEG/xYRBv8WEAb/FhAF/xUPBf8ZFAn/GRMI/xcRBf8XEAX/FxEI/xkUDf8SEQv/N1B3/1x/wv8bIzH/Eg8H/xYSCP8WEgj/FxEI/xYRCP8WDwX/GRQJ/xkTCf8YEwj/GBIJ/xgSC/8YEwz/DhQW/1N2sv94pPz/TWmf/wkJA/8WEwj/FxMJ/xgTCf8XEgj/FhEG/xsWCv8bFQr/GBQI/xcSCf8YEgv/BQcD/0Vllf9unO3/eKT8/1l8uf8KCgP/GBMI/xgTCf8YEwn/GBII/xgRBv8cFgr/GRQJ/wgFAP8NCAP/EQwG/yQzUv9ile3/Y5bv/0Bfmv8QFyP/FRIK/xgTCf8YEwn/GBQK/xgTCf8ZEQb/HRcM/xcSCv8eKj//Q2yr/zFLeP9hk+r/V4XS/yY8Wf8PERP/Ehcd/xUgMv8MDhP/FBAI/xcTCv8YEwn/GBEI/x0XDP8UEAz/O1uU/1qS7/9aku//WYjY/yg+X/8RGB//LkVw/0pzuv9ilPP/LkRy/w4RF/8SERL/FRAI/xkSCf8eGA3/DxAQ/0Ryv/9WjvP/Vo7z/zJRg/8MFB3/LlCG/1CD2/84WI//PmKi/05+1f82XKL/L0+I/w8PDf8ZEwn/HhgN/w4QEf9BcMX/Uor3/1KK9/8RHC//HzVd/0Z/4P9KgOD/Gy9O/w8TFP8xVZT/Sobv/0V93v8QExn/GRMJ/xwYDf8TEAr/HjVa/0h72v9Sivf/HTBV/xYmQf9Khu//SoDg/zJYk/8MDAf/NF6f/0qG7/9Khu//ERUd/xoTCv8cFgv/GxcN/xUaIv86YrD/UYr3/zViqv8NFSH/LlGR/zlnsP8JFBz/Gy9R/0p/3f9JhOz/K0mD/xMQDv8aFAv/HBgN/xwZEP8UEg3/IT50/0F76/85fff/J1ak/wwZK/8KEhz/GzZp/zl57/85deP/JkR8/wkLEv8YEgn/GhMK/xwZD/8cGhH/FxUP/xUiOv80ZLz/OX32/zd57/8nVqX/IUSE/zVx3/8ya9H/Hz94/w4PEf8WEgn/GRQK/xkTCf8bGhH/HBoS/xsZEv8TExL/EiA5/yZRof8ybdX/OX33/zl78v8yac3/FitO/w8PC/8WEQj/GBMI/xgTCf8ZFAr/HBsT/xwbE/8bGhH/GRkQ/xUUDf8PExb/ECRE/yxiv/8sXrb/ECJA/w8NCv8ZFQ7/GhUN/xgTCf8YEgb/GBMG/x0bFP8cGxP/GhoQ/xoaEf8aGRD/GRgO/xIQC/8JDA7/CQsN/xIQCv8ZFhD/HBgS/xsXEf8aFg7/GRQL/xkUCf8eHBX/HBoS/xgYDv8ZGA//GhgP/xgXDf8YFw3/GBYM/xgUCv8YFgz/GRcO/xsYEf8cGRL/GxgR/xoXD/8aFw7/",
@@ -241,7 +259,7 @@
     }
   },
   "scoreboardHud": {
-    "_note": "ゲーム標準のスコアボード（画面下）で、各チームのシャットダウン金額・KDA・CS の列を読む範囲（画面座標）。1920x1080・HUD 拡大率既定で実測。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する。",
+    "_note": "ゲーム標準のスコアボード（画面下）で、各チームのシャットダウン金額・KDA・CS の列を読む範囲（画面座標）。1920x1080・HUD 拡大率既定で実測。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する（900・1440・2160 で確認。数字の字形は高さごとに違うので digits.json の stack に高さごとの形がある。900 ではドリーム メーカーのアイコンがゲームの絵と合わず見つからない）。",
     "xs": [
       795,
       1020
@@ -261,5 +279,93 @@
       "w": 38,
       "h": 22
     }
+  },
+  "itemHud": {
+    "_note": "ゲーム標準のスコアボードのアイテム欄（トリンケットを除く 6 枠）を行ごとに切り出す範囲 [青, 赤] の x と、y・w・h・rowH（画面座標）。心の鋼の 4 桁目が一番左の枠の左にはみ出すので、2026-11-22 に左へ 10px・上へ 4px 広げた（右・下の端は同じ。900 では下の行ほどアイコンの上の端が帯の外に出て、オーンの強化の枠が切れていた。枠の位置は slots.origin で合わせる）。wide: 4 桁になるアイテム（心の鋼。4 桁目はアイコンの左に 1〜5px はみ出して左隣のアイコンの右下に乗る。左隣が stacks のアイテムなら 4 桁目を探さない。2026-11-22、613320263 の 1026・1268 を 4 つの高さで確認）。stacks のアイテムを持つ選手がいるときだけ scoreboardHud.everyMs ごとに読み、アイコンの形（Data Dragon の size px）で場所を探して右下の白い数字を読む（並びは値段順なので枠の番号では決まらない）。maxDiff: アイコンの上半分の平均の差（0〜255）がこれ以下なら見つけたとする（実画面で持っている行 28 以下・持っていない行 50 以上）。stacks: ゲームがアイコンに数を出すアイテムの ID → 上限（0 = 上限なし。HUD で上限に届いたら金色）。reader.use が new のときは全部のアイテムの枠を読むので、ここは色（上限・temp）のためだけに使い、ここに無いアイテムも白い数字で出す。old のときは今までどおりここのアイテムだけ読む。ポーション・コントロール ワード・ビスケットの個数は API の数を使うので入れない。temp: 時間で消える数（ヒュブリス。ゲームが出しているのは効果中の追加 AD とみられる）。HUD で橙。1080 のリプレイで数を読めたのは 1082・3041・6697・1083・2031・1101・1102・3070・3004・2526・6657・3866・3867・3869・3870・3877（2026-11-18）。16.23 では 3003（285〜350）・3119（285〜354）・3871（1〜4）・3876（0〜4）・3008（1〜2）・3168（0〜2）も読めた（2026-11-18）。2033・1103 は同じ仕組みの仲間として入れてあり、画面ではまだ見ていない。1920x1080・HUD 拡大率既定で実測。1080 以外の解像度では web/read.js の scaleRect でゲームの高さに換算する（900・1440・2160 で確認。数字の字形は高さごとに違うので digits.json の stack に高さごとの形がある。900 ではドリーム メーカーのアイコンがゲームの絵と合わず見つからない）",
+    "xs": [
+      626,
+      1128
+    ],
+    "y": 858,
+    "w": 172,
+    "h": 34,
+    "rowH": 44,
+    "size": 24,
+    "maxDiff": 38,
+    "slots": {
+      "_note": "枠で読む（reader.use が new。read.js の readSlots）: 6 枠の位置（1080 の、左上が origin [青の x, 赤の x, 1 行目の y]（行は rowH おき）の帯の中の x・y。中央から値段の高い順。[青, 赤]）x0・step と y、探す幅 search（px、高さ/1080 の切り上げ倍）、アイコンの差の上限 maxDiff（相対の見比べの前に、これを超える枠は読まない）、灰色の判定 grey（見本の色の濃さのこの倍未満ならクールダウン中で読まない）。looseMaxDiff: 絵がゲームとずれたアイテムを、値段の順で入れる枠が 1 つだけのときに置く差の上限（至点のソリ・ドリーム メーカー等）。位置は 16.22・16.23 の 1080 の記録の分布から（2026-11-18）",
+      "origin": [
+        636,
+        1138,
+        862
+      ],
+      "x0": [
+        135,
+        2
+      ],
+      "step": [
+        -26.6,
+        25.7
+      ],
+      "y": 2,
+      "search": 2,
+      "maxDiff": 60,
+      "looseMaxDiff": 80,
+      "grey": 0.5
+    },
+    "stacks": {
+      "1082": 10,
+      "1083": 0,
+      "1101": 0,
+      "1102": 0,
+      "1103": 0,
+      "2031": 0,
+      "2033": 0,
+      "2526": 360,
+      "3003": 360,
+      "3004": 360,
+      "3008": 10,
+      "3041": 25,
+      "3070": 360,
+      "3084": 0,
+      "3119": 360,
+      "3168": 10,
+      "3866": 0,
+      "3867": 0,
+      "3869": 0,
+      "3870": 0,
+      "3871": 0,
+      "3876": 0,
+      "3877": 0,
+      "6657": 10,
+      "6697": 0
+    },
+    "temp": [
+      6697
+    ],
+    "wide": [
+      3084
+    ],
+    "forge": {
+      "_note": "オーンの強化（API に出ない。スコアボードのアイコンの外周に橙の枠と右下に金床の印が付く）。web/read.js の forgedFromPicks: オーンのいるチームの行で、見つけたアイコンの枠の上半分（外周の帯）を templates（ゲームの高さごと、アイコンの大きさの正方形の BGRA。A = 255 の画素だけ比べる）と比べ、画素ごとの差の大きいほうから trim の割合を捨てた平均が maxDiff 以下なら強化（枠を横切る白い線・900 で 1px 未満にずれて絵と混ざった画素に引きずられない）。見本と maxDiff は 2026-11-22 の 10 試合の録画から（maxDiff は 5 試合ずつで作って残りで確かめた、強化済みの最大と強化なしの最小の間: 900 12 と 19.3、1080 7.6 と 19.9、1440 6.2 と 15.5、2160 5.8 と 22.2）。印は数字と重なるので使わない。灰色（クールダウン・倒れている）は読まない。見本は tools/testdata/forge.mjs template で録画から作る",
+      "maxDiff": {
+        "900": 15.5,
+        "1080": 13.5,
+        "1440": 10.5,
+        "2160": 14
+      },
+      "trim": 0.2,
+      "templates": {
+        "900": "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",
+        "1080": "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",
+        "1440": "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",
+        "2160": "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"
+      }
+    }
+  },
+  "reader": {
+    "_note": "画面の読み取りの作り直し（docs/recognition-redesign.md）。use: new（数字は digits.json の model・stack.model の CNN、アイテムの数は枠で読む、ドラゴンの属性は相対の判定）か old（今までの 5x7 の見本・アイコンを探す・絶対の差）。shadow: true なら使わない方も並べて読み、食い違いを数えて残す（HUD の window.readerDiag。影運用。設計 6 章。読む計算が倍になるので既定は false。読む時間は shadow に関係なく readerDiag.ms に残る）",
+    "use": "new",
+    "shadow": false
   }
 }
