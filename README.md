@@ -23,7 +23,7 @@ LoL HUD Overlay is a free Windows app that, when you spectate a League of Legend
 
 - 観戦画面は**ボーダーレスウィンドウ**にしてください
 - ショートカット（既定。ゲームが前面のとき）: Shift+H 表示 / 非表示、Shift+R 読み直し、Shift+O 設定画面（ショートカットは設定画面で変えられます）
-- 自分がプレイしているときは何も表示しません（観戦専用）
+- 自分がプレイしている間は何も表示しません（観戦専用）。試合が終わった後のリザルト（設定でオン）だけは、自分の試合でも出せます
 
 ## 不具合・要望・質問 / Bug reports, requests, questions
 
