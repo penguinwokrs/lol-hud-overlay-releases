@@ -6,10 +6,10 @@ body:
     attributes:
       value: |
         This issue is **public**. Any language is fine.
-        For permission, credit, redistribution, or paid tournaments, see the [Terms of use](https://github.com/penguinwokrs/lol-hud-overlay-releases/blob/main/TERMS.md#english) first.
+        For permission, credit, redistribution, or paid tournaments, see the [Terms of use](https://lolhud.penguinwokrs.app/en/terms/) first.
 
         この Issue は**公開**されます。何語でも大丈夫です。
-        許諾・クレジット表記・再配布・有料の大会については、先に[利用条件](https://github.com/penguinwokrs/lol-hud-overlay-releases/blob/main/TERMS.md)をご覧ください。
+        許諾・クレジット表記・再配布・有料の大会については、先に[利用条件](https://lolhud.penguinwokrs.app/terms/)をご覧ください。
   - type: textarea
     id: question
     attributes:
