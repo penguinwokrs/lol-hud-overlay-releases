@@ -91,7 +91,7 @@
   },
   "data": {
     "_note": "このファイル（と digits.json）はアプリとは別に更新できる（配布用リポジトリの data/。署名つき）。version: データの版（上げたら data-v<version> のタグで公開）、minApp: このデータを読めるアプリの最低の版",
-    "version": 11,
+    "version": 12,
     "minApp": "0.1.20",
     "digitsSha256": "244c197507ad289d802b7f39fa070de7d624d53610325d62fa8530299856a2d4"
   },
@@ -127,7 +127,7 @@
     }
   },
   "spellIcons": {
-    "_note": "サモナースペルの画像。名前（API の rawDisplayName の中の名前）→ 場所。lcu: LoL クライアントの /lol-game-data/assets/ の下（小文字。HUD はここを先に使い、予備は Data Dragon の summoner.json の同じ名前。#315。基本のスペルは LCU の v1/summoner-spells.json の iconPath を 16.23 で写した。前のバージョンのアプリは Data Dragon（summoner.json）を先に見るので、基本のスペルを足しても、開いてから summoner.json が届くまでの短い間だけ LCU の画像になる（届けば前と同じ）。表に無いスペルは Data Dragon）。試合中に強化されるもの（Data Dragon に無い）もここ、cd: CommunityDragon の game/data/spells/icons2d/ のファイル名（LCU にも無いもの。アプリが起動時から裏でキャッシュに入れる）。どこにも無い強化版は、名前の頭（S5_ 等を外す）が一致する元のスペルの Data Dragon の画像。スマイトは 通常 → アンリーシュド → ペット別プライマル（スコーチクロウ・ガストウォーカー・モスストンパー）、テレポートは真テレポート",
+    "_note": "サモナースペルの画像。名前（API の rawDisplayName の中の名前）→ 場所。lcu: LoL クライアントの /lol-game-data/assets/ の下（小文字。HUD はここを先に使い、予備は Data Dragon の summoner.json の同じ名前。#315。基本のスペルは LCU の v1/summoner-spells.json の iconPath を 16.23 で写した。前のバージョンのアプリは Data Dragon（summoner.json）を先に見るので、基本のスペルを足しても、開いてから summoner.json が届くまでの短い間だけ LCU の画像になる（届けば前と同じ）。表に無いスペルは Data Dragon）。試合中に強化されるもの（Data Dragon に無い）もここ、cd: CommunityDragon の game/data/spells/icons2d/ のファイル名（LCU にも無いものと、lcu にだけある強化版の予備＝クライアントが無いとき。#355。アプリが起動時から裏でキャッシュに入れる）。どこにも無い強化版は、名前の頭（S5_ 等を外す）が一致する元のスペルの Data Dragon の画像。スマイトは 通常 → アンリーシュド → ペット別プライマル（スコーチクロウ・ガストウォーカー・モスストンパー）、テレポートは真テレポート",
     "lcu": {
       "SummonerBarrier": "data/spells/icons2d/summonerbarrier.png",
       "SummonerBoost": "data/spells/icons2d/summoner_boost.png",
@@ -148,7 +148,10 @@
     },
     "cd": {
       "S5_SummonerSmitePlayerGanker": "avatarsmite_firstupgrade.png",
-      "S12_SummonerTeleportUpgrade": "unleashed_teleport_new.png"
+      "S12_SummonerTeleportUpgrade": "unleashed_teleport_new.png",
+      "SummonerSmiteAvatarOffensive": "1101_smite.png",
+      "SummonerSmiteAvatarUtility": "1102_smite.png",
+      "SummonerSmiteAvatarDefensive": "1103_smite.png"
     }
   },
   "drakeIcons": {
