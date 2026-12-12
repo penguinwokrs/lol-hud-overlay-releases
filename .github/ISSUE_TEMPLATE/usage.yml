@@ -6,11 +6,11 @@ body:
     attributes:
       value: |
         Thank you for using LoL HUD Overlay! This report is optional. You don't need permission to use it in streams or tournaments (including ones with entry fees or prize pools).
-        For questions about permission or the conditions (credit etc.), see the [Terms of use](https://github.com/penguinwokrs/lol-hud-overlay-releases/blob/main/TERMS.md#english).
+        For questions about permission or the conditions (credit etc.), see the [Terms of use](https://lolhud.penguinwokrs.app/en/terms/).
         This will be public. Any language is fine.
 
         使っていただき、ありがとうございます。この報告は任意です。配信・大会（参加費・賞金のある大会を含む）で使うのに、許諾は要りません。
-        許諾や条件（クレジット表記など）についてのご相談は、[利用条件](https://github.com/penguinwokrs/lol-hud-overlay-releases/blob/main/TERMS.md)をご覧ください。
+        許諾や条件（クレジット表記など）についてのご相談は、[利用条件](https://lolhud.penguinwokrs.app/terms/)をご覧ください。
         内容は公開されます。何語でも大丈夫です。
   - type: input
     id: event
