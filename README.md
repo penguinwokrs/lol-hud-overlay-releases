@@ -45,9 +45,11 @@ Please open an [issue](https://github.com/penguinwokrs/lol-hud-overlay-releases/
 
 ## 利用条件 / Terms of use
 
-[利用条件](TERMS.md)（[English](TERMS.md#english)）の範囲で、個人・団体を問わず無料で使えます。配信・大会（参加費・賞金のある大会を含む）での利用に個別の許諾は要りません。再配布・改変・販売はできません。収益のある大会・配信で使うときは、概要欄・大会のページ・エンドクレジットのどれかに次のクレジットを入れてください（配信・動画・大会のページのどれも無い大会では、省略していただいてかまいません）。
+[利用条件](https://lolhud.penguinwokrs.app/terms/)（[English](https://lolhud.penguinwokrs.app/en/terms/)）の範囲で、個人・団体を問わず無料で使えます。配信・大会（参加費・賞金のある大会を含む）での利用に個別の許諾は要りません。再配布・改変・販売はできません。収益のある大会・配信で使うときは、概要欄・大会のページ・エンドクレジットのどれかに次のクレジットを入れてください（配信・動画・大会のページのどれも無い大会では、省略していただいてかまいません）。
 
-    HUD: LoL HUD Overlay — https://github.com/penguinwokrs/lol-hud-overlay-releases
+    LoL HUD Overlay by KoMa (@koma_1o1) — https://lolhud.penguinwokrs.app/
+
+これまでの表記（`HUD: LoL HUD Overlay — https://github.com/penguinwokrs/lol-hud-overlay-releases` など）も、そのまま使っていただいてかまいません。
 
 ---
 
